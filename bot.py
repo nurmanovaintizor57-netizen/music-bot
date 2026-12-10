@@ -35,7 +35,7 @@ TOKEN = os.getenv("BOT_TOKEN")
 if not TOKEN:
     raise SystemExit("BOT_TOKEN .env faylida ko'rsatilmagan")
 ADMINS = {int(x) for x in os.getenv("ADMIN_IDS", "").split(",") if x.strip()}
-ADMIN_CONTACT = os.getenv("ADMIN_CONTACT", "@situs_vip")
+ADMIN_CONTACT = os.getenv("ADMIN_CONTACT", "@uzs_294)
 PRO_PRICE_UZS = int(os.getenv("PRO_PRICE_UZS", "3000") or 3000)
 PRO_DAYS = int(os.getenv("PRO_DAYS", "30") or 30)
 
